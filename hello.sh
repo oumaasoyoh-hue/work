@@ -1,1 +1,3 @@
-echo "hello, World"
+#!/bin/bash
+
+echo "Hello, $1"
